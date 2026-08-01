@@ -9,7 +9,7 @@ cask "minim" do
   desc "Native macOS image compressor for PNG, JPG, WebP, GIF and APNG"
   homepage "https://github.com/syanbo/Minim"
 
-  depends_on macos: ">= :sonoma"
+  depends_on macos: :sonoma
   depends_on arch: :arm64
 
   app "轻图.app"
