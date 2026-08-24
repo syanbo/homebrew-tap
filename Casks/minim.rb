@@ -1,6 +1,6 @@
 cask "minim" do
-  version "1.2.1"
-  sha256 "2e4d3f374d34005ed60f5331e9eff91dbf4b5f025e30b6397207c500934211dd"
+  version "1.2.2"
+  sha256 "6a69f4b40dccea6aaf9b84a64b2e64c96970345b223bf72accc34c7232be457f"
 
   url "https://github.com/syanbo/Minim/releases/download/v#{version}/Minim-#{version}.dmg",
       verified: "github.com/syanbo/Minim/"
