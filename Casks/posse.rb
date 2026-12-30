@@ -1,9 +1,9 @@
 cask "posse" do
   arch arm: "arm64", intel: "amd64"
 
-  version "0.2.8"
-  sha256 arm:   "2715494442d6211822f00134be3f9941b46e150691ac9d3ac0cc6c4f2efc34cf",
-         intel: "4ef1619828dcdb065f38edb8ac23d4a4ff44eb5f4f885734bf8cbbd86f1fa997"
+  version "0.2.9"
+  sha256 arm:   "1f8927904c8077cd9806d26b06d8bd1a2ad388a4293e04208fd38a5abc4e8c38",
+         intel: "8518a735bb4ae62cfdd1390b1f26810363d538efce226f1846c39a00cdac233e"
 
   url "https://posse.shaoyan.uk/Posse-#{version}-#{arch}.dmg"
   name "Posse"
